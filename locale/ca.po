@@ -9,3 +9,11 @@ msgstr "Fabricant"
 msgctxt "model:ir.ui.menu,name:menu_manufacturer"
 msgid "Manufacturers"
 msgstr "Fabricant"
+
+msgctxt "field:party.party,manufacturer:"
+msgid "Manufacturer"
+msgstr "Fabricants"
+
+msgctxt "help:party.party,manufacturer:"
+msgid "Check this box if the partner is a manufacturer."
+msgstr "Marqueu aquesta casella si el tercer és un fabricant."
